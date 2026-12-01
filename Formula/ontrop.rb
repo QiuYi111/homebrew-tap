@@ -1,17 +1,17 @@
 class Ontrop < Formula
   desc "Sub-1 MB live-hackable Janet Lisp agent harness"
   homepage "https://github.com/QiuYi111/ontrop"
-  version "0.3.8"
+  version "0.3.9"
 
   on_macos do
     on_arm do
-      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.8/ontrop-0.3.8-macos-arm64.tar.gz"
-      sha256 "383c2a8497fd0ed5134e99ec1dc0359a322f4c3817439b230eb8e5a4dcf8ff31"
+      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.9/ontrop-0.3.9-macos-arm64.tar.gz"
+      sha256 "0870248c2823e6ed8b9755a4574e79001b87a103ebd592a12fbb2c24df7a1403"
     end
 
     on_intel do
-      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.8/ontrop-0.3.8-macos-x86_64.tar.gz"
-      sha256 "110518eaffbc616892dcfd2db088c161cab13f6be72c75f08a7327a74da2e3cd"
+      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.3.9/ontrop-0.3.9-macos-x86_64.tar.gz"
+      sha256 "39a03289a87f46e3f9d9a8c1006c01eb650d7f39e46fc93b02b239ac72b7e158"
     end
   end
 
