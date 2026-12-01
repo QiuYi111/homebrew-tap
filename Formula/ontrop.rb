@@ -16,8 +16,7 @@ class Ontrop < Formula
   end
 
   def install
-    arch = Hardware::CPU.arm? ? "arm64" : "x86_64"
-    bin.install "ontrop-#{version}-macos-#{arch}/ontrop"
+    bin.install "ontrop"
   end
 
   test do
