@@ -1,17 +1,17 @@
 class Ontrop < Formula
   desc "Sub-1 MB live-programmable coding agent & Eshell substrate in Janet Lisp"
   homepage "https://github.com/QiuYi111/ontrop"
-  version "0.6.9"
+  version "0.7.0"
 
   on_macos do
     on_arm do
-      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.6.9/ontrop-0.6.9-macos-arm64.tar.gz"
-      sha256 "7d42373442dd83b9e8f5d2acf3e04ff16ab7e8435eabd9953f49525e92b9e378"
+      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.7.0/ontrop-0.7.0-macos-arm64.tar.gz"
+      sha256 "44a6c74b7ed8da4c250436febeb4aee540b41dfdd192dfeab2862a20390e61d2"
     end
 
     on_intel do
-      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.6.9/ontrop-0.6.9-macos-x86_64.tar.gz"
-      sha256 "a87a976951e3b113256b392a412fc1f6b9cdcf2d7f0ea41b9726f3956a7bb5ef"
+      url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.7.0/ontrop-0.7.0-macos-x86_64.tar.gz"
+      sha256 "d992187d1c7543d42bc656cd156011d741dab36509f44ce71d2cd8b96979f604"
     end
   end
 
