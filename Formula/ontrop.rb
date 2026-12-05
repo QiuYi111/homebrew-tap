@@ -3,8 +3,12 @@ class Ontrop < Formula
   homepage "https://github.com/QiuYi111/ontrop"
   version "0.7.4"
 
-  # Only macOS binaries are published; state that explicitly instead of leaving
-  # a platform with no `url`, which Homebrew rejects as an invalid formula.
+  # Only macOS binaries are published. The top-level url/sha256 give every
+  # platform something to parse; on_macos overrides them with arch-specific
+  # builds. Without a top-level url Homebrew rejects the formula outright
+  # ("formula requires at least a URL") on platforms the on_macos block skips.
+  url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.7.4/ontrop-0.7.4-macos-universal.tar.gz"
+  sha256 "f4bec177e3380e577c529f962352c69528edd1907ff454e0dadf5c8df4c32e19"
   depends_on :macos
 
   on_macos do
