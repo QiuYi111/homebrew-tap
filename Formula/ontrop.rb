@@ -3,6 +3,10 @@ class Ontrop < Formula
   homepage "https://github.com/QiuYi111/ontrop"
   version "0.7.4"
 
+  # Only macOS binaries are published; state that explicitly instead of leaving
+  # a platform with no `url`, which Homebrew rejects as an invalid formula.
+  depends_on :macos
+
   on_macos do
     on_arm do
       url "https://cdn.jsdelivr.net/gh/QiuYi111/ontrop-dist@v0.7.4/ontrop-0.7.4-macos-arm64.tar.gz"
